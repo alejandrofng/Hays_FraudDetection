@@ -1,4 +1,4 @@
-﻿namespace FraudDetection;
+﻿namespace FraudDetection.Domain;
 
 public sealed record Order(
     int OrderId,

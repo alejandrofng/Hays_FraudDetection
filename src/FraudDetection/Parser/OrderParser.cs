@@ -1,4 +1,6 @@
-﻿namespace FraudDetection;
+﻿using FraudDetection.Domain;
+
+namespace FraudDetection.Parser;
 
 public static class OrderParser
 {
