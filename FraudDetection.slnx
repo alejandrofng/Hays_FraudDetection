@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/FraudDetection.Console/FraudDetection.Console.csproj" />
+  <Project Path="src/FraudDetection/FraudDetection.csproj" />
+  <Project Path="tests/FraudDetectionTests/FraudDetectionTests.csproj" />
+</Solution>
